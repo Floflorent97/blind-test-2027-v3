@@ -1,0 +1,4 @@
+project_id = "blindtest"
+
+[functions.deezer-preview]
+verify_jwt = false
